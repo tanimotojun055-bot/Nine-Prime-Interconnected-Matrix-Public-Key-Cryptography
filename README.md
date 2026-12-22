@@ -1,3 +1,29 @@
+
+Nine-Prime Interconnected Matrix Public-Key Cryptography
+Provisional name: 9P-IM-PKC · Public research concept v0.2 · 12 November 2026
+English overview · 
+
+日本語概要
+English overview
+Research status. This document outlines a hypothesis and a preliminary design for public-key encryption. The transformation, encryption and decryption algorithms, and analysis of attack complexity remain incomplete. Neither security nor resistance to quantum attacks has been established. Do not use this design for confidential communications.
+The proposed design starts with nine distinct large primes chosen independently and kept secret. It forms nine products, each from a pair of these primes, and arranges the products in a 3 × 3 matrix. The proposal calls for a transformation that combines information from all nine entries to generate a public key.
+The aim is to keep the individual primes and products private and make it difficult to tell whether a partial guess about the secret is correct. If a compromise or unauthorized use is detected, the proposed key rotation procedure replaces all nine secret primes. These are design goals. The research distinguishes them from properties that have been established mathematically.
+Scope for Bitcoin readers. This draft describes an encryption concept. It does not specify a digital signature scheme for authorizing Bitcoin transactions.
+日本語概要
+研究構想 v0.2／2026年11月12日
+研究上の注意： 本書は、新しい公開鍵暗号方式に関する研究仮説・基本設計をまとめたものであり、暗号方式の完成、安全性の証明、耐量子性の実証を意味しない。具体的な変換関数、暗号化・復号アルゴリズム、攻撃計算量の解析は未完成である。実際の機密通信に使用しないこと。
+本研究は、独立に選んだ9個の相異なる巨大素数を秘密情報の基礎とし、それらから2個ずつを選んで作った9個の積を3×3行列に配置し、さらに行列全体への相互結合変換を通して公開鍵を生成する方式を検討する。
+狙いは、個々の積や素数をそのまま公開せず、秘密情報の部分的な解読や正誤判定を難しくすることである。また、漏洩や不正利用が検知された場合、9個の秘密素数をすべて作り直す全鍵更新を組み込む。以下では、設計上の希望と数学的に成立が確認された性質を区別する。
+
+ビットコインの開発者の方へ　本稿は公開鍵暗号による暗号化の構想を扱っています。ビットコインの取引を承認する電子署名方式は、本稿では定義していません。
+
+
+
+
+
+
+
+
 # Nine-Prime-Interconnected-Matrix-Public-Key-Cryptography
 9素数・3×3行列相互結合型公開鍵暗号の研究構想
 9素数・3×3行列相互結合型公開鍵暗号の研究構想
